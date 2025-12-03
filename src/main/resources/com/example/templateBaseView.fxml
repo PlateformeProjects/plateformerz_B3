@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.controllers.TemplateBaseController"
+            styleClass="root" style="-fx-padding:0;">
+            
+    <top>
+        <HBox fx:id="titleBar" styleClass="title-bar">
+            <Label text="Plateforme TrackerZ" styleClass="title-label"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="✕" onAction="#handleClose" styleClass="close-button" />
+        </HBox>
+    </top>
+
+    <!-- Content placeholder -->
+    <center>
+        <StackPane fx:id="contentArea" />
+    </center>
+
+</BorderPane>

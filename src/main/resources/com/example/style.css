@@ -1,0 +1,161 @@
+.root {
+    -fx-background-color: #121212;
+    -fx-text-fill: #ffffff;
+	 -fx-padding: 0;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+#rootPane {
+    -fx-background-color: #121212;
+}
+/* Titre */
+.label, .text {
+    -fx-text-fill: #ffffff;
+}
+
+/* TableView */
+.table-view {
+    -fx-background-color: #1e1e1e;
+    -fx-table-cell-border-color: #2e2e2e;
+    -fx-text-background-color: #ffffff;
+    -fx-control-inner-background: #1e1e1e;
+}
+
+.table-row-cell {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #ffffff;
+}
+.table-row-cell:filled:selected, .table-row-cell:focused:selected {
+    -fx-background-color: #333333;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2a2a2a;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+}
+
+.table-cell {
+    -fx-text-fill: #dddddd;
+}
+
+/* Champs de formulaire */
+.text-field, .combo-box {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #444444;
+}
+
+/* Boutons */
+.button {
+    -fx-background-color: #2b2b2b;
+    -fx-text-fill: white;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.button:hover {
+    -fx-background-color: #3c3c3c;
+}
+
+#addButton {
+    -fx-background-color: #1e7e34;
+    -fx-text-fill: white;
+}
+#addButton:hover {
+    -fx-background-color: #28a745;
+}
+
+.delete-button {
+    -fx-background-color: #b71c1c;
+    -fx-text-fill: white;
+}
+.delete-button:hover {
+    -fx-background-color: #e53935;
+}
+
+
+/* Pour le conteneur principal */
+.root, .anchor-pane, .vbox, .border-pane {
+    -fx-background-color: #121212;
+}
+
+/* Pour la zone "Ajouter un étudiant" si elle est dans une autre pane */
+.titled-pane > .content, .titled-pane {
+    -fx-background-color: #121212;
+}
+
+
+/* //////////////////////////////// */
+.root {
+    -fx-background-color: #1e1e1e;
+    /* -fx-background-radius: 12; */
+    /* -fx-background-radius: 0 0 8 8  ; */
+
+    -fx-padding: 20;
+    -fx-spacing: 10;
+}
+
+.title-bar {
+    -fx-background-color: #2a2a2a;
+    -fx-padding: 8;
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 10;
+    /* -fx-background-radius: 8 8 0 0 ; */
+}
+
+.title-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 0 0 0 8;
+    -fx-font-weight: bold;
+}
+
+.close-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.close-button:hover {
+    -fx-text-fill: #ff4d4d;
+}
+
+.content-box {
+    -fx-padding: 40 20 40 20;
+    -fx-alignment: CENTER;
+}
+
+.main-title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.blue-button {
+    -fx-background-color: #0078D7;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+}
+
+.blue-button:hover {
+    -fx-background-color: #005bb5;
+}
+
+.green-button {
+    -fx-background-color: #22c55e;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+}
+
+.green-button:hover {
+    -fx-background-color: #16a34a;
+}

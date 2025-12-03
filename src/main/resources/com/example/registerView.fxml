@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.geometry.Insets?>
+
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/8.0.171"
+      xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controllers.ConnectController">
+
+    <VBox spacing="10" alignment="center">
+        <Label text="Register" style="-fx-font-size: 28px; -fx-font-weight: bold;" />
+
+        <Label text="Username"/>
+        <TextField fx:id="usernameField" promptText="username" maxWidth="200"/>
+
+        <Label text="Password"/>
+        <PasswordField  fx:id="passwordField" promptText="password" maxWidth="200"/>
+
+		<Button fx:id="primaryButton"
+              text="register"
+              onAction="#register"
+              style="-fx-font-size: 16px; -fx-background-color: #22c55e; -fx-text-fill: white; -fx-background-radius: 8px; -fx-padding: 10 20;-fx-cursor: hand;"/>
+
+        <Button fx:id="backToHome"
+              text="Back"
+              onAction="#backToHome"
+              style="
+              -fx-font-size: 16px;
+              -fx-background-color:rgb(120, 59, 240); 
+              -fx-text-fill: white; 
+              -fx-background-radius: 8px; 
+              -fx-padding: 10 20;
+              -fx-cursor: hand;
+        "/>            
+
+    </VBox>
+</VBox>
+

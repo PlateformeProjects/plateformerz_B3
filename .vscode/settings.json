@@ -1,0 +1,26 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#6997c2",
+        "activityBar.background": "#6997c2",
+        "activityBar.foreground": "#15202b",
+        "activityBar.inactiveForeground": "#15202b99",
+        "activityBarBadge.background": "#edd2e0",
+        "activityBarBadge.foreground": "#15202b",
+        "commandCenter.border": "#e7e7e799",
+        "sash.hoverBorder": "#6997c2",
+        "statusBar.background": "#487eb0",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBarItem.hoverBackground": "#6997c2",
+        "statusBarItem.remoteBackground": "#487eb0",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "titleBar.activeBackground": "#487eb0",
+        "titleBar.activeForeground": "#e7e7e7",
+        "titleBar.inactiveBackground": "#487eb099",
+        "titleBar.inactiveForeground": "#e7e7e799"
+    },
+    "peacock.color": "#487eb0",
+
+    // Ajoute ça à la fin (avant la fermeture })
+    "java.jdt.ls.vmargs": "--add-exports=javafx.graphics/com.sun.javafx.application=ALL-UNNAMED --add-opens=javafx.graphics/javafx.stage=ALL-UNNAMED --add-opens=javafx.controls/javafx.scene.control=ALL-UNNAMED"
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.controllers.StatisticsController"
+      spacing="20"
+      alignment="TOP_CENTER"
+      style="-fx-background-color: #1e1e1e; -fx-padding: 30;"
+      prefWidth="800"
+      prefHeight="600">
+
+    <!-- Boutons alignés horizontalement -->
+    <HBox spacing="15" alignment="CENTER">
+        <Button text="Dashboard"
+                onAction="#gotToDashboard"
+                style="-fx-background-color: #2563eb; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 8 16;" />
+        
+        <Button fx:id="switchButton"
+                text="Voir répartition par tranche d'âge"
+                onAction="#switchChart"
+                style="-fx-background-color: #10b981; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 8 16;" />
+    </HBox>
+
+    <!-- Graphique -->
+    <BarChart fx:id="barChart"
+              title="Moyenne des étudiants"
+              animated="false"
+              legendVisible="false"
+              verticalGridLinesVisible="false"
+              prefWidth="750"
+              prefHeight="500">
+        <xAxis>
+            <CategoryAxis fx:id="xAxis" label="Nom" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis fx:id="yAxis" label="Moyenne" />
+        </yAxis>
+    </BarChart>
+
+</VBox>

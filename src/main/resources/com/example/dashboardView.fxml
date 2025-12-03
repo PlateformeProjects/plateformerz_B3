@@ -1,0 +1,110 @@
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+
+<VBox xmlns="http://javafx.com/javafx/8.0.171"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.controllers.DashboardController"
+      spacing="20" alignment="TOP_CENTER" >
+    
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <BorderPane >
+
+        <!-- Header -->
+        <top>
+            <VBox alignment="CENTER" style="-fx-padding: 0 0 20 0; " >
+                <Label text="🎓 Student Management" 
+                       style="-fx-font-size: 26px; -fx-font-weight: bold;" />
+                <Label text="Gérez vos étudiants simplement" 
+                       style="-fx-font-size: 14px;" />
+            </VBox>
+        </top>
+
+        <!-- Table -->
+        <center>
+            <VBox spacing="15">
+                
+                <HBox spacing="10" style="-fx-padding: 0 10 10 10;" alignment="CENTER_LEFT">
+                    <!-- Recherche à gauche -->
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <Label text="🔍 Rechercher :" />
+                        <TextField fx:id="searchField" promptText="Nom, prénom..." prefWidth="200"/>
+                        <Button text="Effacer" onAction="#clearSearch" style="-fx-cursor: hand;"/>
+                    </HBox>
+
+                    <!-- Espace flexible au milieu -->
+                    <javafx.scene.layout.Region fx:id="spacer" HBox.hgrow="ALWAYS" />
+
+                    <!-- Boutons à droite -->
+                    <HBox spacing="10" alignment="CENTER_RIGHT">
+                        <Button fx:id="exportButton"
+                                text="Export CSV"
+                                onAction="#handleExport"
+                                style="-fx-background-color: #0078D7; -fx-text-fill: white; -fx-background-radius: 5px; -fx-padding: 8 16; -fx-cursor: hand;" />
+                        <Button fx:id="statisticsButton"
+                                text="Statistiques"
+                                onAction="#goToStatistics"
+                                style="-fx-background-color: rgb(181, 54, 212); -fx-text-fill: white; -fx-background-radius: 5px; -fx-padding: 8 16; -fx-cursor: hand;" />
+                    </HBox>
+                </HBox>
+
+
+                
+
+
+                <!-- Table -->
+                <TableView fx:id="studentTable" prefHeight="500">
+                    <columns>
+                        <TableColumn fx:id="idColumn" text="ID"/>
+                        <TableColumn fx:id="nameColumn" text="Nom" />
+                        <TableColumn fx:id="firstnameColumn" text="Prénom" />
+                        <TableColumn fx:id="ageColumn" text="Âge" />
+                        <TableColumn fx:id="gradeColumn" text="Classe"/>
+                        <TableColumn fx:id="averageColumn" text="Moyenne" />
+                        <TableColumn fx:id="controlsColumn" text="Actions" />
+                    </columns>
+                </TableView>
+
+                <HBox spacing="15" style="-fx-padding: 0 10 10 50;" alignment="CENTER">
+                    <Button text="◀ Précédent" onAction="#previousPage" style="-fx-cursor: hand;"/>
+                    <Label fx:id="pageLabel" text="Page 1" style="-fx-font-weight: bold;" />
+                    <Button text="Suivant ▶" onAction="#nextPage" style="-fx-cursor: hand;"/>
+                </HBox>
+            </VBox>
+        </center>
+
+
+        <!-- Formulaire bas -->
+        <bottom>
+            <VBox spacing="10" style=" -fx-border-color: #ccc; -fx-border-radius: 5; -fx-background-radius: 5;">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+                <Label text="➕ Ajouter un étudiant"
+                       style="-fx-font-size: 16px; -fx-font-weight: bold; " />
+
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="nameField" promptText="Nom" prefWidth="120"/>
+                    <TextField fx:id="firstnameField" promptText="Prénom" prefWidth="120"/>
+                    <TextField fx:id="ageField" promptText="Âge" prefWidth="80"/>
+                    <ComboBox fx:id="gradeField" prefWidth="100" promptText="Classe" style="-fx-cursor: hand;" />
+
+                    <Button text="💾 Enregistrer" onAction="#saveNewStudent" 
+                            style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;-fx-cursor: hand;"/>
+                </HBox>
+            </VBox>
+        </bottom>
+
+    </BorderPane>
+</VBox>
